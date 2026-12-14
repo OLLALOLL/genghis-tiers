@@ -1187,6 +1187,10 @@
     width: 100%;
     text-align: center;
     position: relative;
+    max-height: calc(100vh - 40px);
+    max-height: calc(100dvh - 40px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
   }
   .player-card-close{
     position: absolute;
