@@ -2412,7 +2412,7 @@ const BASE_PATH = '';
 // before touching the database.
 (function(){
   const OFFICIAL = 'https://tiers.ollaloll.com';
-  const okHosts = ['tiers.ollaloll.com', 'ollaloll.github.io', 'localhost', '127.0.0.1', '[::1]'];
+  const okHosts = ['tiers.ollaloll.com', 'localhost', '127.0.0.1', '[::1]'];
   const h = location.hostname;
   if(location.protocol === 'file:' || okHosts.indexOf(h) !== -1 || h.endsWith('.localhost')) return;
   document.title = 'Outdated version - Genghis Tiers';
