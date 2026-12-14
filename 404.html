@@ -7,23 +7,23 @@
 <meta name="description" content="Genghis Tiers is a Minecraft PvP tier list and leaderboard — player rankings and tiers for Sword, Axe, UHC, Pot, Mace, Crystal, SMP and more.">
 <meta name="keywords" content="Genghis Tiers, Genghis tier list, Minecraft PvP tier list, Minecraft PvP tiers, PvP leaderboard, Minecraft tierlist, Sword tier list, Mace tier list, UHC tier list">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://ollaloll.github.io/genghis-tiers/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Genghis Tiers","alternateName":["Genghis Tierlist","Genghis Tier List"],"url":"https://ollaloll.github.io/genghis-tiers/","description":"Minecraft PvP tier list and leaderboard","inLanguage":"en"}</script>
+<link rel="canonical" href="https://tiers.ollaloll.com/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Genghis Tiers","alternateName":["Genghis Tierlist","Genghis Tier List"],"url":"https://tiers.ollaloll.com/","description":"Minecraft PvP tier list and leaderboard","inLanguage":"en"}</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Genghis Tiers">
 <meta property="og:title" content="Genghis Tiers — PvP Tier List">
 <meta property="og:description" content="Minecraft PvP tier list and leaderboard — rankings across Sword, Axe, UHC, Pot, Mace and more.">
-<meta property="og:image" content="https://ollaloll.github.io/genghis-tiers/og-image.png">
+<meta property="og:image" content="https://tiers.ollaloll.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:url" content="https://ollaloll.github.io/genghis-tiers/">
+<meta property="og:url" content="https://tiers.ollaloll.com/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Genghis Tiers — PvP Tier List">
 <meta name="twitter:description" content="Minecraft PvP tier list and leaderboard — rankings across Sword, Axe, UHC, Pot, Mace and more.">
-<meta name="twitter:image" content="https://ollaloll.github.io/genghis-tiers/og-image.png">
-<link rel="manifest" href="/genghis-tiers/manifest.json">
+<meta name="twitter:image" content="https://tiers.ollaloll.com/og-image.png">
+<link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#121016">
-<link rel="apple-touch-icon" href="/genghis-tiers/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Genghis Tiers">
@@ -2401,18 +2401,18 @@
 
 // Fill these in from your Supabase project (Project Settings -> API).
 // See the deployment guide for exact steps.
-// This site is hosted at ollaloll.github.io/genghis-tiers/ (a GitHub Pages
+// This site is hosted at ollaloll.github.io/ (a GitHub Pages
 // project site, not a custom domain), so every route, asset link and the
 // service worker have to live under this path prefix instead of assuming
 // the site owns the whole domain root.
-const BASE_PATH = '/genghis-tiers';
+const BASE_PATH = '';
 
 // Outdated-copy guard: only the official address (and local testing) may run
 // this site. Any other host (old test deploys) shows a notice and stops
 // before touching the database.
 (function(){
-  const OFFICIAL = 'https://ollaloll.com/genghistiers';
-  const okHosts = ['ollaloll.github.io', 'localhost', '127.0.0.1', '[::1]'];
+  const OFFICIAL = 'https://tiers.ollaloll.com';
+  const okHosts = ['tiers.ollaloll.com', 'ollaloll.github.io', 'localhost', '127.0.0.1', '[::1]'];
   const h = location.hostname;
   if(location.protocol === 'file:' || okHosts.indexOf(h) !== -1 || h.endsWith('.localhost')) return;
   document.title = 'Outdated version - Genghis Tiers';
@@ -2420,7 +2420,7 @@ const BASE_PATH = '/genghis-tiers';
     '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#121016;color:#eee;font-family:system-ui,sans-serif;text-align:center">' +
     '<div style="max-width:420px"><div style="font-size:44px;margin-bottom:8px">&#9888;&#65039;</div>' +
     '<h1 style="margin:0 0 10px;font-size:24px">Outdated version</h1>' +
-    '<p style="margin:0 0 22px;color:#b8b2c4;line-height:1.5">This is an old copy of Genghis Tiers and is no longer updated. Please go to ollaloll.com/genghistiers.</p>' +
+    '<p style="margin:0 0 22px;color:#b8b2c4;line-height:1.5">This is an old copy of Genghis Tiers and is no longer updated. Please go to tiers.ollaloll.com.</p>' +
     '<a href="' + OFFICIAL + '" style="display:inline-block;padding:12px 22px;border-radius:12px;background:#8b5cf6;color:#fff;text-decoration:none;font-weight:600">Go to the official site</a></div></div>';
   throw new Error('Outdated copy: halted');
 })();

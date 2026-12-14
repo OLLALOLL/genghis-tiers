@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin
 
-Sitemap: https://ollaloll.github.io/genghis-tiers/sitemap.xml
+Sitemap: https://tiers.ollaloll.com/sitemap.xml

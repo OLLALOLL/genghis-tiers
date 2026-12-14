@@ -1,10 +1,10 @@
-const CACHE_NAME = 'genghis-tiers-v2';
+const CACHE_NAME = 'genghis-tiers-v3';
 const SHELL_URLS = [
-  '/genghis-tiers/',
-  '/genghis-tiers/index.html',
-  '/genghis-tiers/manifest.json',
-  '/genghis-tiers/icon-192.png',
-  '/genghis-tiers/icon-512.png',
+  '/',
+  '/index.html',
+  '/manifest.json',
+  '/icon-192.png',
+  '/icon-512.png',
 ];
 
 self.addEventListener('install', (event) => {
@@ -42,6 +42,6 @@ self.addEventListener('fetch', (event) => {
         caches.open(CACHE_NAME).then((cache) => cache.put(req, copy)).catch(() => {});
         return res;
       })
-      .catch(() => caches.match(req).then((cached) => cached || caches.match('/genghis-tiers/index.html')))
+      .catch(() => caches.match(req).then((cached) => cached || caches.match('/index.html')))
   );
 });
